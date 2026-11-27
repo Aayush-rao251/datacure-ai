@@ -1,0 +1,54 @@
+customer_id,full_name,email,gender,signup_date,age,monthly_spend,country,satisfaction_score,account_status
+CUST-1001,Alice Johnson,alice.johnson@acme.io,Female,2024-01-12,29,420.50,United States,4.5,Active
+CUST-1002,"  Bob Smith ",bob.smith@globex.com,male,2024-01-18,35,610.00,USA,4.2,active
+CUST-1003,Claire Davis,claire.davis@initech.org,F,02/04/2024,42,890.25,United States,4.8,Active
+CUST-1004,David Brown,david.brown@@example.com,Male,2024-02-14,-5,310.00,UK,3.9,Active
+CUST-1005,Eva Martinez,eva.martinez@soylent.co,female,2024-02-20,31,540.75,Canada,4.6,Active
+CUST-1006,Frank Wilson,frank.wilson@umbrella.net,M,2024-13-45,48,720.00,usa,3.5,Inactive
+CUST-1007,Grace Lee,grace.lee@stark.io,Female,2024-03-03,27,,India,4.9,Active
+CUST-1008,Henry Clark,invalid-email.com,Male,2024-03-10,39,480.00,United Kingdom,4.1,Pending
+CUST-1009,Ivy Patel,ivy.patel@wayne.com,F,15-03-2024,33,515.40,india,4.7,Active
+CUST-1010,Jack Taylor,jack.taylor@oscorp.io,Male,2024-03-22,245,650.00,U.S.A.,4.0,Active
+CUST-1001,Alice Johnson,alice.johnson@acme.io,Female,2024-01-12,29,420.50,United States,4.5,Active
+CUST-1011,Karen White,karen.white@hooli.com,Female,2024-04-01,thirty-two,495.00,United States,4.3,Active
+CUST-1012,Liam Harris,liam.harris@piedpiper.io,Male,04/05/2024,44,-120.50,uk,2.1,Inactive
+CUST-1013,,mia.thomas@veridian.com,female,2024-04-11,26,385.00,Canada,4.4,Active
+CUST-1014,Noah Jackson,noah.jackson@massive.co,M,2024-04-18,37,"$1,450.00",United States,4.6,Active
+CUST-1015,Olivia Moore,olivia.moore@cyberdyne.ai,Female,2024-04-25,30,48500.00,United States,5.0,Active
+CUST-1016,Paul Anderson,paul.anderson@aperture.org,Male,unknown,52,580.00,United Kingdom,3.8,Active
+CUST-1017,Quinn Scott,quinn.scott@blackmesa.io,Non-Binary,2024-05-02,28,410.00,Canada,4.5,Active
+CUST-1018,Rachel Green,rachel.green@centralperk.com,Female,2024-05-09, 41 ,530.25,usa,4.2,active
+CUST-1019,Samir Khan,samir.khan@techcorp.in,Male,2024-05-14,34,670.00,India,99,Active
+CUST-1020,Tina Lopez,tina.lopez@vanguard.co,?,2024-05-19,36,490.00,United States,4.1,
+CUST-1021,Uma Verma,uma.verma@infosys.in,Female,2024-05-24,25,340.00,India,4.4,Active
+CUST-1022,Victor King,victor.king@lexcorp.com,Male,2024-06-01,55,TBD,United States,-1,Pending
+CUST-1023,Wendy Adams,wendy.adams@dynamo.io,female,2024-06-08,38,590.00,United Kingdom,4.0,Active
+CUST-1024,Xavier Cruz,xavier.cruz@solaris.net,M,2024-06-15,N/A,460.00,canada,3.7,Active
+CUST-1025,Yara Brooks,yara.brooks@zenith.io,Female,2024-06-21,32,510.00,United States,N/A,Active
+CUST-1026,Zane Foster,zane.foster@hyperion.co,Male,2024-06-28,45,740.00,USA,4.3,Inactive
+CUST-1002,Bob Smith,bob.smith@globex.com,Male,2024-01-18,35,610.00,United States,4.2,Active
+CUST-1027,"   ",nina.reed@aurora.io,Female,2024-07-04,29,430.00,Canada,4.6,Active
+CUST-1028,Oscar Diaz,oscar.diaz@nova,Male,2024-07-10,40,625.00,United States,4.1,Active
+CUST-1029,Priya Nair,priya.nair@kinetix.in,F,2024-07-16,31,550.00,India,4.8,Active
+CUST-1030,Quentin Cole,quentin.cole@apex.org,Male,2024-07-22,98,810.00,United Kingdom,3.6,Active
+CUST-1031,Rosa Bennett,rosa.bennett@stratos.co,Female,2024-07-29,24,395.00,United States,4.5,   
+CUST-1032,Steven Price,steven.price@cobalt.io,male,08/05/2024,47,680.00,USA,4.0,Active
+CUST-1033,Tara Jenkins,tara.jenkins@helix.net,Female,2024-08-12,33,505.00,Canada,4.7,Active
+CUST-1034,Ulysses Perry,ulysses.perry@orbit.io,M,2024-08-19,51,775.00,United States,3.9,?
+CUST-1035,Valerie Ross,valerie.ross@beacon.co,Female,2024-08-25,36,560.00,United Kingdom,4.4,Active
+CUST-1036,Walter Powell,walter.powell@vector.io,Male,2024-09-01,43,640.00,United States,4.2,Active
+CUST-1037,Xena Long,xena.long@prism.org,Female,2024-09-07,28,445.00,india,4.6,Active
+CUST-1038,Yusuf Ali,yusuf.ali@crescent.io,Male,2024-09-14,39,595.00,United Kingdom,4.3,Active
+CUST-1039,Zoe Barnes,zoe.barnes@summit.co,F,2024-09-20,30,475.00,Canada,4.5,Active
+CUST-1040,Arthur Pendelton,arthur.p@monolith.io,Male,2024-09-27,46,710.00,United States,4.1,inactive
+CUST-1041,Bella Ross,bella.ross@radiant.io,Female,2024-10-03,29,435.00,United States,4.4,Active
+CUST-1042,Carlos Mendez,carlos.m@horizon.co,Male,2024-10-09,35,615.00,usa,4.2,Active
+CUST-1043,Diana Prince,diana.p@themyscira.org,Female,2024-10-15,32,890.00,United States,4.9,Active
+CUST-1044,Ethan Hunt,ethan.hunt@imf.gov,Male,2024-10-21,41,920.00,United States,4.7,Active
+CUST-1045,Fiona Gallagher,fiona.g@northside.co,Female,2024-10-27,27,360.00,UK,3.8,Active
+CUST-1046,George Bailey,george.b@bedford.org,Male,2024-11-02,54,790.00,United States,4.5,Active
+CUST-1047,Hannah Abbott,hannah.a@hogwarts.edu,Female,2024-11-08,23,310.00,United Kingdom,4.6,Active
+CUST-1048,Ian Malcolm,ian.malcolm@chaos.io,Male,2024-11-14,48,840.00,United States,4.0,Active
+CUST-1049,Julia Chen,julia.chen@pacific.ai,Female,2024-11-20,31,575.00,Canada,4.8,Active
+CUST-1050,Kevin Hart,kevin.hart@laugh.co,Male,2024-11-25,42,630.00,United States,4.3,Active
+CUST-1015,Olivia Moore,olivia.moore@cyberdyne.ai,Female,2024-04-25,30,48500.00,United States,5.0,Active
